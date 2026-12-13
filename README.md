@@ -36,11 +36,10 @@ The application shows one of four categories:
 I also added input validation to make sure that the values are not empty, are valid numbers, and are greater than zero.
 ## Design
 I used HTML to create the form and CSS to style the page. I added different colors for each BMI category to make the results easier to understand.
-
 ## Screenshots
-[1.png]
-[2.png]
-[3.png]
-[4.png]
+![Main page](1.png)
+![Result](2.png)
+![0 0](3.png)
+![BMI results](4.png)
 ## Conclusion
 While working on this assignment, I learned how to create a basic server with Node.js and Express.js. I practiced using GET and POST routes, middleware, HTML forms, and server-side validation. I also learned how to connect the frontend with the backend and display the calculated result on a web page.
