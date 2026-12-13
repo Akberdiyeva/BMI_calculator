@@ -1,0 +1,140 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f2eb;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #293b35;
+}
+
+.container {
+    background-color: #fffefa;
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    border: 1px solid #e5e1d6;
+    border-top: 5px solid #d58b55;
+    border-radius: 6px;
+}
+
+h1 {
+    color: #293b35;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+p {
+    color: #777d72;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    color: #394b42;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d8d8ce;
+    border-radius: 4px;
+    background-color: #faf9f5;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #668879;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    background-color: #496b5b;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #365344;
+}
+
+/* BMI Result */
+
+.result {
+    text-align: center;
+    padding: 22px;
+    margin: 22px 0;
+    border-radius: 5px;
+}
+
+.result h2 {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.result p {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.underweight {
+    background-color: #e8eff4;
+    color: #42647d;
+}
+
+.normal {
+    background-color: #e7efe7;
+    color: #416849;
+}
+
+.overweight {
+    background-color: #f8efdc;
+    color: #98702c;
+}
+
+.obese {
+    background-color: #f4e5e1;
+    color: #a34f43;
+}
+
+.back-link {
+    display: block;
+    text-decoration: none;
+    margin-top: 18px;
+}
+
+.back-link button {
+    width: 100%;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
